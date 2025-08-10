@@ -1,0 +1,32 @@
+.top{
+    display: flex;
+    justify-content: space-between;
+}
+.forum1{
+    display: flex;
+    justify-content: center;
+}
+.main1{
+    background-color: palegoldenrod;
+    margin-left: 218px;
+    margin-right: 33px;
+    position: absolute;
+    top: 40%;
+    left: 38%;
+    transform: translate(-50%, -50%);
+}
+
+.s1{
+    padding-left: 53px;
+}
+.s2{
+    padding-left: 44px;
+}
+.s3{
+    padding-left: 3px;
+}
+
+
+.sub1{
+    margin-left:386px;
+}

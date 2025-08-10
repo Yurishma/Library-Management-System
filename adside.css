@@ -1,0 +1,35 @@
+
+
+
+
+
+
+
+.forum{
+    display: flex;
+    justify-content: center;
+}
+.main{
+    background-color:burlywood;
+    margin-right: 33px;
+
+    border-radius: 20px;
+   
+}
+.b1{
+    padding-left: 103px;
+}
+
+.b2{
+    padding-left: 132px;
+}
+.b3{
+    padding-left: 106px;
+}
+.b4{
+    padding-left: 18px;
+}
+
+.sub1{
+    float: right;
+}

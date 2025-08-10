@@ -1,0 +1,32 @@
+
+
+body{
+    background-image: url(lib.jpg);
+    background-size: cover;
+}
+.top{
+   display: flex;
+   justify-content: space-between;
+}
+.box{
+    background-color:whitesmoke;
+    border-radius: 55px;
+    margin-left: 337px;
+    margin-right: 44;
+    width: 625px;
+    height: 323px;
+    margin-top:  83px;
+  }
+  .element{
+    padding-left: 176px;
+    padding-top: 32px;
+}
+  .element1{
+    padding-left: 152px;
+    padding-top: 14px;
+}
+ .sub{
+    padding-left: 490px;
+    
+    padding-top: 41px;
+ }

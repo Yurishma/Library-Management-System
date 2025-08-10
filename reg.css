@@ -1,0 +1,48 @@
+
+
+body{
+    background-image: url(lib.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+
+   
+}
+.top{
+   display: flex;
+   justify-content: space-between;
+   background-color: white;
+}
+.box{
+    background:beige;
+    border-radius: 55px;
+    margin-left: 337px;
+    margin-right: 44;
+    width: 625px;
+    height: 357px;
+    margin-top:  83px;
+  }
+  .element{
+    padding-left: 187px;
+    padding-top: 3px;
+}
+  .element1{
+    padding-left: 164px;
+    padding-top: 3px;
+}
+.element2{
+    padding-left: 184px;
+}
+
+.element3{
+    padding-left: 174px;
+}
+
+.element4{
+    padding-left: 130px;
+}
+ .sub{
+    padding-left: 490px;
+    
+    padding-top: 41px;
+ }
